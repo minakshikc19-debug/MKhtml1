@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>メルボルン, オーストラリア 旅行紹介</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Google Fonts & Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&family=Roboto+Mono&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    /* Reset */
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {  
+      font-family: 'Roboto', 'Roboto Mono', sans-serif;  
+      background: #fdf6e3;  
+      color: #282828;  
+      margin: 0;  
+      line-height: 1.6;  
+    }
+
+    .presentation-container {  
+      max-width: 1280px;  
+      margin: 50px auto;  
+      background: #ffffff;  
+      border-radius: 22px;  
+      box-shadow: 0 10px 40px rgba(197, 170, 130, 0.18);  
+      overflow: hidden;  
+      padding: 40px 30px;
+    }
+
+    .slide {  
+      display: none;  
+      padding: 30px 20px;  
+      min-height: 600px;  
+      animation: fadeIn 0.6s ease;  
+    }
+
+    .slide.active { display: block; }
+
+    @keyframes fadeIn {  
+      from { opacity: 0; transform: translateY(20px); }  
+      to { opacity: 1; transform: translateY(0); }  
+    }
+
+    h1, h2 {  
+      margin-bottom: 20px;  
+      font-weight: bold;  
+    }
+
+    h1 {  
+      font-size: 3rem;  
+      text-align: center;  
+      background: linear-gradient(90deg, #52796f 0%, #b5c99a 70%, #f4a259 100%);  
+      -webkit-background-clip: text;  
+      -webkit-text-fill-color: transparent;  
+      margin-bottom: 30px;  
+    }
+
+    h2 {  
+      font-size: 2.1rem;  
+      color: #e09f3e;  
+      border-left: 6px solid #b5c99a;  
+      padding-left: 16px;  
+      margin-top: 18px;  
+    }
+
+    /* Table styling */
+    .slide table {  
+      width: 100%;  
+      border-collapse: collapse;  
+      margin: 25px 0;  
+      font-size: 1.15rem;  
+    }
+
+    th, td {  
+      padding: 16px 12px;  
+      text-align: left;  
+      border-bottom: 1px solid #d7c9a3;  
+    }
+
+    th {  
+      background: linear-gradient(90deg, #ffe081 60%, #faedcd 100%);  
+      color: #734f13;  
+      font-size: 1.2rem;  
+    }
+
+    td img, .img-large {  
+      border-radius: 14px;  
+      max-width: 95%;  
+      max-height: 300px;  
+      box-shadow: 0 4px 20px rgba(224, 159, 62, 0.15);  
+      transition: transform 0.3s ease;  
+    }
+
+    td img:hover, .img-large:hover { transform: scale(1.03); }
+
+    .slide-controls { text-align:center; margin: 25px 0 30px 0; }
+
+    .btn {  
+      background: linear-gradient(90deg, #ffe081 0%, #e09f3e 100%);  
+      border: none;  
+      color: #5e4936;  
+      font-weight: bold;  
+      font-size: 1.2em;  
+      border-radius: 50px;  
+      padding: 14px 46px;  
+      margin: 8px 24px;  
+      cursor: pointer;  
+      box-shadow: 0 4px 14px rgba(224, 159, 62, 0.15);  
+      transition: all 0.3s ease;  
+    }
+
+    .btn:hover {  
+      background: linear-gradient(90deg, #e09f3e 0%, #ffe081 100%);  
+      transform: translateY(-2px);  
+      box-shadow: 0 6px 18px rgba(224, 159, 62, 0.25);  
+    }
+
+    @media (max-width: 900px) {  
+      .presentation-container { max-width: 98vw; padding: 20px 15px; }  
+      table { width: 100%; }  
+      .slide { padding: 20px 10px; min-height: 460px; }  
+      h1 { font-size: 1.8rem; }  
+      h2 { font-size: 1.2rem; }  
+      table th, table td { padding: 10px; font-size: 1rem; }  
+    }
+  </style>
+</head>
+
+<body>
+  <div class="presentation-container">
+
+    <!-- Slide 1 -->
+    <div class="slide active">
+      <h1><i class="fa-solid fa-earth-oceania"></i> メルボルン, オーストラリア</h1>
+      <h2><i class="fa-solid fa-location-dot"></i> どこにある？</h2>
+      <table>
+        <tr><th>国名</th><td>オーストラリア</td></tr>
+        <tr><th>都市名</th><td>メルボルン (Melbourne)</td></tr>
+        <tr><th>特徴</th><td>メルボルンは活気に満ちた多文化都市で、創造性、芸術、豊かなカフェ文化が特徴です。世界で最も住みやすい都市の一つとして何度も評価されており、多様性とライフスタイルが美しく融合する場所です。</td></tr>
+      </table>
+      <div style="text-align:center;">
+        <img src="melbourne map.gif" alt="メルボルンの地図" width="520">
+        <div style="margin-top:7px;font-size:0.99em;color:#836953;">メルボルンの地図</div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+      <h2><i class="fa-solid fa-utensils"></i> メルボルンのカフェ & グルメ</h2>
+      <table>
+        <tr>
+          <th>料理ジャンル</th>
+          <th>おすすめの場所</th>
+          <th>画像</th>
+        </tr>
+        <tr>
+          <td>コーヒー文化・カフェ</td>
+          <td><a href="https://www.sevenseeds.com.au/" target="_blank">Seven Seeds Coffee</a></td>
+          <td><img src="seven seeds.jpg" alt="メルボルン カフェ"></td>
+        </tr>
+        <tr>
+          <td>オーストラリア料理</td>
+          <td><a href="https://www.rockpoolbarandgrill.com.au/melbourne/" target="_blank">Rockpool Bar & Grill</a></td>
+          <td><img src="roockpool bar.jpg" alt="グリル料理"></td>
+        </tr>
+        <tr>
+          <td>フュージョン料理</td>
+          <td><a href="https://www.chinchinrestaurant.com.au/" target="_blank">Chin Chin</a></td>
+          <td><img src="chin chin.webp" alt="チンチン レストラン"></td>
+        </tr>
+        <tr>
+          <td>マーケット・屋台グルメ</td>
+          <td><a href="https://qvm.com.au/" target="_blank">Queen Victoria Market</a></td>
+          <td><img src="queen.jpg" alt="クイーンビクトリアマーケット"></td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Slide 3 -->
+<div class="slide">
+  <h2><i class="fa-solid fa-map-location-dot"></i> 観光地 ＆ アクティビティ</h2>
+  <table>
+    <tr>
+      <th>場所</th>
+      <th>できること</th>
+      <th>画像</th>
+    </tr>
+    <tr>
+      <td>メルボルン動物園</td>
+      <td>コアラ・カンガルーなどの動物と触れ合える。家族連れや友達とゆったりと一日楽しめます。</td>
+      <td><img src="kangroo.jpg" alt="メルボルン動物園"  width="520" class="uniform-img"></td>
+    </tr>
+    <tr>
+      <td>グレートオーシャンロード</td>
+      <td>海沿いの絶景ドライブが楽しめる。途中でビーチに立ち寄ったり、写真スポットもたくさんあります。</td>
+      <td><img src="great ocean road.jpg" alt="グレートオーシャンロード" width="520" class="uniform-img"></td>
+    </tr>
+    <tr>
+      <td>ロイヤル・ボタニック・ガーデン</td>
+      <td>美しい庭園で散歩やピクニックが楽しめる。静かな場所でリラックスしながら自然を満喫できます。</td>
+      <td><img src="royal garden.jpg" alt="ロイヤル・ボタニック・ガーデン" width="520" class="uniform-img"></td>
+    </tr>
+    <tr>
+      <td>フェデレーション・スクエア</td>
+      <td>アートやカフェを楽しめる文化的スポット。イベントや展示も頻繁に行われていて飽きません。</td>
+      <td><img src="fed square.jpg" alt="フェデレーション・スクエア" width="520" class="uniform-img"></td>
+    </tr>
+    <tr>
+      <td>ユーリカ・スカイデッキ</td>
+      <td>展望台から街全体の景色を一望できる。夜景も美しく、特別な写真を撮るのに最適です。</td>
+      <td><img src="sky deck.jpg" alt="ユーリカ・スカイデッキ" width="520" class="uniform-img"></td>
+    </tr>
+  </table>
+</div>
+
+    <!-- Slide 4 -->
+    <div class="slide">
+      <h2><i class="fa-solid fa-circle-info"></i> Summary</h2>
+      <table>
+        <tr><th>治安</th><td>とても良い（深夜は注意）</td></tr>
+        <tr><th>英語力</th><td>英語は広く話されているため、旅行中のコミュニケーションに問題はありません。</td></tr>
+        <tr><th>おすすめ季節</th><td>春（9〜11月）・秋（3〜5月）</td></tr>
+      </table>
+      <p style="margin-top:15px; text-align:center; font-size:16px; color:#555;">
+        私のメルボルン旅行は本当に楽しいものでした。街の美しい景色、活気あるカフェ文化、素晴らしい観光スポットを体験できました。
+      </p>
+      <div style="text-align:center; margin-top:20px;">
+        <img src="melbourne.jpeg" alt="Beautiful Melbourne" class="img-large" style="border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.2); width:90%; max-width:900px;">
+      </div>
+    </div>
+
+    <!-- Slide 5 -->
+<div class="slide">
+  <h1>ありがとうございました！</h1>
+  <p style="text-align:center;font-size:1.4rem;">
+    メルボルン旅行の紹介をご覧いただきありがとうございます 🌏
+  </p>
+  <div style="text-align:center; margin-top: 20px;">
+    <img src="mel 1.jpg" width="400" alt="Melbourne 1" style="margin:10px;">
+    <img src="mel 2.jpg" width="400" alt="Melbourne 2" style="margin:10px;">
+    <img src="mel 3.webp" width="400" alt="Melbourne 3" style="margin:10px;">
+    <img src="mel 4.avif" width="400" alt="Melbourne 4" style="margin:10px;">
+  </div>
+</div>
+
+
+    <!-- Controls -->
+    <div class="slide-controls">
+      <button class="btn" id="prevBtn">&lt; 前へ</button>
+      <button class="btn" id="nextBtn">次へ &gt;</button>
+    </div>
+  </div>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    let current = 0;
+
+    const showSlide = (idx) => {
+      slides.forEach((s,i)=>s.classList.toggle('active', i===idx));
+      window.scrollTo({top:0, behavior:'smooth'});
+    };
+
+    document.getElementById('prevBtn').onclick = () => {
+      current = (current > 0) ? current - 1 : slides.length - 1;
+      showSlide(current);
+    };
+
+    document.getElementById('nextBtn').onclick = () => {
+      current = (current < slides.length - 1) ? current + 1 : 0;
+      showSlide(current);
+    };
+  </script>
+</body>
+</html>
